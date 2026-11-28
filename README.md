@@ -18,6 +18,7 @@
 | ------- |
 | [0056-merge-intervals](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
+| [0229-majority-element-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0229-majority-element-ii) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2974-minimum-number-game](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/2974-minimum-number-game) |
 ## Tree
@@ -57,6 +58,7 @@
 | [0056-merge-intervals](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
 | [0198-house-robber](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0198-house-robber) |
+| [0229-majority-element-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0229-majority-element-ii) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
 | [2974-minimum-number-game](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/2974-minimum-number-game) |
 ## Two Pointers
@@ -135,6 +137,7 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0202-happy-number) |
+| [0229-majority-element-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0229-majority-element-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -151,4 +154,12 @@
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
