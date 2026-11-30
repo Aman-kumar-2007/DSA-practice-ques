@@ -66,6 +66,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
 | [0202-happy-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0202-happy-number) |
+| [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
 ## Quicksort
 |  |
 | ------- |
@@ -119,6 +120,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0198-house-robber) |
+| [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
 ## Memoization
 |  |
@@ -129,6 +131,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0058-length-of-last-word) |
+| [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
 ## Trie
 |  |
 | ------- |
