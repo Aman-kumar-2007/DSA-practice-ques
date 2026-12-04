@@ -70,6 +70,7 @@
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
 | [0202-happy-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0202-happy-number) |
 | [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/3884-first-matching-character-from-both-ends) |
 ## Quicksort
 |  |
 | ------- |
@@ -137,6 +138,7 @@
 | [0014-longest-common-prefix](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0058-length-of-last-word) |
 | [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
