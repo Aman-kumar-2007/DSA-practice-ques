@@ -55,6 +55,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0014-longest-common-prefix) |
+| [0046-permutations](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0048-rotate-image) |
 | [0056-merge-intervals](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
@@ -160,6 +161,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0090-subsets-ii) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
