@@ -8,6 +8,7 @@
 | [0048-rotate-image](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0202-happy-number) |
+| [0509-fibonacci-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0509-fibonacci-number) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [3360-stone-removal-game](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/3360-stone-removal-game) |
 ## Greedy
@@ -132,11 +133,13 @@
 | [0198-house-robber](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
+| [0509-fibonacci-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0509-fibonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/1143-longest-common-subsequence) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0070-climbing-stairs) |
+| [0509-fibonacci-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0509-fibonacci-number) |
 ## String
 |  |
 | ------- |
@@ -192,4 +195,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0022-generate-parentheses) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
