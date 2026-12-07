@@ -124,6 +124,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
@@ -137,6 +138,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0014-longest-common-prefix) |
+| [0022-generate-parentheses](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0058-length-of-last-word) |
 | [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/1143-longest-common-subsequence) |
@@ -157,6 +159,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0090-subsets-ii) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
@@ -180,4 +183,8 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/1143-longest-common-subsequence) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
