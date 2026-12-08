@@ -65,6 +65,7 @@
 | [0078-subsets](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0090-subsets-ii) |
 | [0198-house-robber](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0229-majority-element-ii) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
 | [2974-minimum-number-game](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/2974-minimum-number-game) |
@@ -131,6 +132,7 @@
 | [0022-generate-parentheses](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0213-house-robber-ii) |
 | [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0509-fibonacci-number) |
