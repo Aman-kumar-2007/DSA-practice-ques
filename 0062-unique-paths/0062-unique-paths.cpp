@@ -1,7 +1,7 @@
 class Solution {
 public:
     int solve(int x,int y ,int m , int n , vector<vector<int>>& dp){
-        if(x >= m -1 && y >= n - 1) return 1;
+        if(x == m -1 && y == n - 1) return 1;
         if(dp[x][y] != -1) return dp[x][y];
 
         int rightPath = 0;
