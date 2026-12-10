@@ -61,6 +61,7 @@
 | [0046-permutations](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
@@ -175,6 +176,7 @@
 | [0022-generate-parentheses](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0090-subsets-ii) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
@@ -210,4 +212,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0062-unique-paths) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
