@@ -58,6 +58,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0014-longest-common-prefix) |
+| [0036-valid-sudoku](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0036-valid-sudoku) |
 | [0046-permutations](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0048-rotate-image) |
@@ -119,6 +120,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0063-unique-paths-ii) |
 ## Stack
@@ -164,6 +166,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0036-valid-sudoku) |
 | [0202-happy-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0229-majority-element-ii) |
 ## Floyd's Cycle Finding Algorithm
