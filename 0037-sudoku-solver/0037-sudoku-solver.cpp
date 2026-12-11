@@ -20,34 +20,32 @@ public:
 
         return true;
     }
-    vector<vector<char>> ans;
-    void solve(int row, int col, vector<vector<char>>& board) {
+
+    bool solve(int row, int col, vector<vector<char>>& board) {
         int n = board.size();
-        if(row == n) {
-          ans = board;
-          return;
+
+        if (row == n) {
+            return true;
         }
+
+        int nxtRow = (col == n-1) ? row + 1 : row;
+        int nxtCol = (col == n-1) ? 0 :  col + 1 ;
 
         if (board[row][col] == '.') {
             for (char k = '1'; k <= '9'; k++) {
                 if (isValid(board, row, col, k)) {
                     board[row][col] = k;
-                    if (col == n - 1)
-                        solve(row + 1, 0, board);
-                    else
-                        solve(row, col + 1, board);
+                    if(solve(nxtRow,nxtCol,board)) return true;
                     board[row][col] = '.';
                 }
             }
+            return false;
         } else {
-            if (col == n - 1)
-                solve(row + 1, 0, board);
-            else
-                solve(row, col + 1, board);
+            return solve(nxtRow,nxtCol,board);
         }
+        return true;
     }
-    void solveSudoku(vector<vector<char>>& board) { 
-      solve(0, 0, board);
-      board = ans;
+    void solveSudoku(vector<vector<char>>& board) {
+        solve(0, 0, board);
     }
 };
