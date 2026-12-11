@@ -73,6 +73,7 @@
 | [0213-house-robber-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0229-majority-element-ii) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
+| [0746-min-cost-climbing-stairs](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0746-min-cost-climbing-stairs) |
 | [2974-minimum-number-game](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/2974-minimum-number-game) |
 ## Two Pointers
 |  |
@@ -146,6 +147,7 @@
 | [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/1143-longest-common-subsequence) |
 ## Memoization
 |  |
