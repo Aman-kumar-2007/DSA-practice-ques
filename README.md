@@ -162,6 +162,7 @@
 | [0058-length-of-last-word](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0058-length-of-last-word) |
 | [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/1143-longest-common-subsequence) |
+| [1844-replace-all-digits-with-characters](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/1844-replace-all-digits-with-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
