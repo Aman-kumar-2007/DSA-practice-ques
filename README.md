@@ -66,6 +66,7 @@
 | [0051-n-queens](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0090-subsets-ii) |
@@ -126,6 +127,7 @@
 | [0037-sudoku-solver](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0064-minimum-path-sum) |
 ## Stack
 |  |
 | ------- |
@@ -141,6 +143,7 @@
 | [0022-generate-parentheses](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0213-house-robber-ii) |
