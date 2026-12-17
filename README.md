@@ -46,6 +46,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0101-symmetric-tree) |
+| [0322-coin-change](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0322-coin-change) |
 ## Binary Tree
 |  |
 | ------- |
@@ -73,6 +74,7 @@
 | [0198-house-robber](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0229-majority-element-ii) |
+| [0322-coin-change](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
 | [0746-min-cost-climbing-stairs](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0746-min-cost-climbing-stairs) |
 | [2974-minimum-number-game](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/2974-minimum-number-game) |
@@ -147,6 +149,7 @@
 | [0070-climbing-stairs](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0509-fibonacci-number) |
@@ -197,6 +200,7 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
@@ -236,4 +240,8 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0037-sudoku-solver) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
