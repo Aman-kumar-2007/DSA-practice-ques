@@ -33,6 +33,7 @@
 | [0099-recover-binary-search-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0101-symmetric-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0145-binary-tree-postorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -41,6 +42,7 @@
 | [0099-recover-binary-search-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0101-symmetric-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0145-binary-tree-postorder-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -55,6 +57,7 @@
 | [0099-recover-binary-search-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0101-symmetric-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0145-binary-tree-postorder-traversal) |
 ## Array
 |  |
 | ------- |
@@ -134,6 +137,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0094-binary-tree-inorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0155-min-stack) |
 ## Design
 |  |
