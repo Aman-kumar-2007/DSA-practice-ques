@@ -248,4 +248,8 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0322-coin-change) |
+## Database
+|  |
+| ------- |
+| [0183-customers-who-never-order](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0183-customers-who-never-order) |
 <!---LeetCode Topics End-->
