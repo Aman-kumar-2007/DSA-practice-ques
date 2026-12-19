@@ -19,6 +19,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
@@ -62,6 +63,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0015-3sum) |
 | [0036-valid-sudoku](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0046-permutations) |
@@ -84,6 +86,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
 | [0202-happy-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0202-happy-number) |
 | [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
