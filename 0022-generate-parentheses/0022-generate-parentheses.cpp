@@ -8,13 +8,13 @@ public:
         }
 
         if(open > 0){
-            tmp.push_back('(');
+            tmp += '(';
             solve(tmp,open-1,close);
             tmp.pop_back();
         }
 
-        if(close > open){
-            tmp.push_back(')');
+        if(open < close){
+            tmp +=')';
             solve(tmp,open,close-1);
             tmp.pop_back();
         }
