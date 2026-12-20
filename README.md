@@ -64,6 +64,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0036-valid-sudoku](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0037-sudoku-solver) |
@@ -88,6 +89,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
 | [0202-happy-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0202-happy-number) |
