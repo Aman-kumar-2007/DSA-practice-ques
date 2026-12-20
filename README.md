@@ -64,6 +64,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0015-3sum) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0036-valid-sudoku](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0046-permutations) |
@@ -116,6 +117,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0098-validate-binary-search-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0099-recover-binary-search-tree) |
 ## Divide and Conquer
