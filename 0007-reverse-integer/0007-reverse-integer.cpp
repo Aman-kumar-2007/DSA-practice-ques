@@ -6,12 +6,10 @@ public:
         while (x != 0) {
             temp = x % 10;
             x /= 10;
-            if (y > INT_MAX / 10 || (y == INT_MAX / 10 && temp > 7))
+            if (y > INT_MAX / 10 || (y < INT_MIN / 10))
                 return 0;
-            if (y < INT_MIN / 10 || (y == INT_MIN / 10 && temp < -8))
-                return 0;
-
             y = y * 10 + temp;
+            
         }
         return y;
     }
