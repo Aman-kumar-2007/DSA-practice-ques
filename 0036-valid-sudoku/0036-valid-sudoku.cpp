@@ -15,8 +15,8 @@ public:
 
                     int a = (i / 3) * 3;
                     int b = (j / 3) * 3;
-                    for (int k = a; k < 3; k++) {
-                        for (int l = b; l < 3; l++) {
+                    for (int k = a; k < 3+a; k++) {
+                        for (int l = b; l < 3 + b; l++) {
                             if (k != i && l != j && board[k][l] == num)
                                 return false;
                         }
