@@ -5,22 +5,21 @@ public:
         sort(nums.begin(),nums.end());
         vector<vector<int>> ans;
         for(int i = 0; i<n; i++){
-            if(i > 0 && nums[i] == nums[i - 1]) continue;
-            int j = i+1;
+            if(i > 0 && nums[i] == nums[i-1]) continue;
+            int j = i + 1;
             int k = n-1;
 
             while(j < k){
                 int total = nums[i] + nums[j] + nums[k];
-                if(total > 0) k--;
-                else if(total < 0) j++;
-                else {
+                if(total == 0){
                     ans.push_back({nums[i],nums[j],nums[k]});
                     j++;
+                    while( j < k && nums[j] == nums[j-1]) j++;
+                } else if(total < 0){
+                    j++;
+                } else k--;
 
-                     while(nums[j] == nums[j-1] && j < k) j++;
-                }
-
-               
+                
             }
         }
         return ans;
