@@ -97,6 +97,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0015-3sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0042-trapping-rain-water) |
@@ -125,6 +126,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0092-reverse-linked-list-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0092-reverse-linked-list-ii) |
 ## Binary Search Tree
 |  |
