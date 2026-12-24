@@ -23,6 +23,7 @@
 | [0047-permutations-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0229-majority-element-ii) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2974-minimum-number-game](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/2974-minimum-number-game) |
@@ -85,6 +86,7 @@
 | [0064-minimum-path-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0078-subsets) |
+| [0088-merge-sorted-array](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0090-subsets-ii) |
 | [0198-house-robber](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0213-house-robber-ii) |
@@ -102,6 +104,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0202-happy-number) |
 | [0392-is-subsequence](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0392-is-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/3884-first-matching-character-from-both-ends) |
