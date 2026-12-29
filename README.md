@@ -69,6 +69,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0027-remove-element) |
@@ -207,6 +208,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0037-sudoku-solver) |
 | [0202-happy-number](https://github.com/Aman-kumar-2007/DSA-practice-ques/tree/master/0202-happy-number) |
